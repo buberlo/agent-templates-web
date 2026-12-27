@@ -49,7 +49,8 @@ export function SiteFooter() {
             {dict.footer.aafGate}
           </a>
           {" · "}
-          {dict.footer.wardenNote}{" "}
+          {dict.footer.wardenNote}
+          {" · "}
           <a
             href={LICENSE_URL}
             className="text-link"
