@@ -37,6 +37,14 @@ export function SiteFooter() {
             >
               {dict.footer.websiteRepo}
             </a>
+            <a
+              href={LICENSE_URL}
+              className="hover:text-foreground"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              {dict.footer.license}
+            </a>
           </div>
         </div>
         <p className="max-w-3xl leading-relaxed">
@@ -50,15 +58,6 @@ export function SiteFooter() {
           </a>
           {" · "}
           {dict.footer.wardenNote}
-          {" · "}
-          <a
-            href={LICENSE_URL}
-            className="text-link"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            {dict.footer.license}
-          </a>
         </p>
       </div>
     </footer>
