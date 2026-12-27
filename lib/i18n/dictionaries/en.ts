@@ -26,6 +26,10 @@ const en: Dictionary = {
     phaseNote:
       "This site is read-only; no accounts or reviews in phase 1.",
     websiteRepo: "Website repo",
+    aafGate: "aaf-gate",
+    wardenNote:
+      "Warden is a local-first enterprise desktop workspace powered by aaf-gate and AgentStencil templates.",
+    license: "Apache-2.0",
   },
   common: {
     taskComplete: "Task complete",

@@ -4,6 +4,11 @@ Public website for [buberlo/agent-templates](https://github.com/buberlo/agent-te
 
 **Phase 1** — static generation, no database, no accounts. All template content is read from the content repository at build time.
 
+## Related projects
+
+- [aaf-gate](https://github.com/buberlo/aaf-gate) — deterministic policy gate, kill switch, call limits, and tamper-evident audit for existing AI agent runtimes.
+- **Warden** — local-first enterprise desktop workspace powered by [aaf-gate](https://github.com/buberlo/aaf-gate) and AgentStencil templates. The Warden source repository is private, so this README does not link to it.
+
 ## Local development
 
 ### Requirements
@@ -101,4 +106,6 @@ See [`docs/ROADMAP.md`](docs/ROADMAP.md) for phases 2 (GitHub login + Postgres f
 
 ## License
 
-Same as the parent project; template content remains in the content repository.
+This repository is licensed under the Apache License, Version 2.0 (`Apache-2.0`). See [LICENSE](LICENSE). Copyright 2026 Konrad Kern.
+
+Template bodies remain in the [content repository](https://github.com/buberlo/agent-templates).

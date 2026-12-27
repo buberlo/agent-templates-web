@@ -34,6 +34,9 @@ export type Dictionary = {
     contentFrom: string;
     phaseNote: string;
     websiteRepo: string;
+    aafGate: string;
+    wardenNote: string;
+    license: string;
   };
   common: {
     taskComplete: string;
