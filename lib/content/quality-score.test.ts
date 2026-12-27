@@ -153,7 +153,7 @@ test("scores published passing and waived templates from the cached catalog", {
 }, () => {
   for (const [id, level] of [
     ["active-directory-entra-workflow", "passes"],
-    ["outreach-workflow", "waived"],
+    ["cv-screening-workflow", "waived"],
   ] as const) {
     const doc = getTemplate(id);
     assert.ok(doc, id);
