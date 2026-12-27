@@ -2,6 +2,7 @@
   "name": "agent-templates-web",
   "version": "0.1.0",
   "private": true,
+  "license": "Apache-2.0",
   "scripts": {
     "fetch-content": "node scripts/fetch-content.mjs",
     "prebuild": "npm run fetch-content",

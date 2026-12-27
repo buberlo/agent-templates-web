@@ -26,6 +26,10 @@ const de: Dictionary = {
     phaseNote:
       "Diese Website ist schreibgeschützt; noch keine Konten oder Reviews (Phase 1).",
     websiteRepo: "Website-Repo",
+    aafGate: "aaf-gate",
+    wardenNote:
+      "Warden ist ein Local-first-Desktop-Arbeitsbereich für Unternehmen, der auf aaf-gate und AgentStencil-Vorlagen aufbaut.",
+    license: "Apache-2.0",
   },
   common: {
     taskComplete: "Aufgabe erledigt",
